@@ -1,0 +1,23 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f9fb;
+}
+/* Custom scrollbar for better look */
+.post-list::-webkit-scrollbar {
+     width: 8px;
+}
+.post-list::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 4px;
+}
+
+.log-in button {
+    border: 0.1px solid black;
+    margin: 10px;
+    
+}
+
+.log-in button a {
+    color: white;
+    background-color: #0000ff9b;
+}

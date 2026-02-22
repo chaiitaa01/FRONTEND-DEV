@@ -1,0 +1,87 @@
+*{
+  font-family: Arial, Helvetica, sans-serif;
+}
+ 
+h3 ,h1{
+    color:  red;
+}
+
+#login {
+    background-color: white;
+}
+
+#signup{
+    color: black;
+    background-color:  red;
+}
+
+.upvote{
+    background-color:  yellow;
+    color: red;
+}
+
+/* descendent selector */ 
+.post a {
+    color: white;
+    background-color:black; 
+}
+
+p+h3 {
+    text-decoration: underline;
+}
+
+.upvote + button {
+    background-color: maroon;
+    color: bisque;
+}
+
+/* child combinator */
+div > input {
+     color:darkviolet;
+     background-color: coral;
+    
+}
+
+div[Id = "myId"] p {
+    color: green;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+}
+
+button:active {
+    background-color: rgb(255, 77, 0);
+    color: white;
+}
+
+p:active {
+    font-weight: bold;
+    color: green;
+}
+
+input[type="radio"]:checked + label {
+    color: slateblue ;
+    font-weight: bold;
+}
+
+div:nth-of-type(2) {
+ background-color: lightcoral;
+}
+
+h1::first-letter {
+    color: darkblue;
+}
+
+p::first-line {
+    color:  purple;
+}
+
+p::selection {
+    background-color: rgb(255, 192, 242);
+}
+
+h3 {
+    background-color: rgb(255, 204, 0);
+}

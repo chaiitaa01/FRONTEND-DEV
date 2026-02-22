@@ -1,0 +1,29 @@
+/*div {
+    height: 50px;
+    width: 100px;
+    background-color: #deb88780;
+    margin-top: 10px;
+    transition: margin-top 2s ease-in 1s;
+}*/
+
+/*#opacity {
+    background-color: #ffaa00;
+    opacity: 1;
+} */
+
+/*div:hover {
+    margin-top: 50px;
+    background-color: #d2691e;
+} */
+
+section {
+    margin: 100px;
+}
+
+div {
+    height: 50px ;
+    width: 200px;
+    margin: 10px;
+    border: 2px solid black;
+    text-align: center;
+}

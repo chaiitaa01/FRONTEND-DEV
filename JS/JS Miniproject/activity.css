@@ -1,0 +1,12 @@
+body {
+    text-align: center;
+}
+
+
+div {
+    height: 10rem;
+    width: 25rem;
+    border: 1px solid black;
+    margin: auto;
+
+}

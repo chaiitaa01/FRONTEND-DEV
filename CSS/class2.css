@@ -1,0 +1,20 @@
+h1 {
+    border: 2px solid black;
+    width: 33.33%;
+}
+
+#outer {
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border: 2px solid black;
+    margin: 50px;
+}
+
+#inner {
+    height: 50px;
+    width: 50px;
+    background-color: yellow;
+    border: 2px dashed black;
+    margin-left: 50%; 
+}

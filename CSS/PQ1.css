@@ -1,0 +1,13 @@
+h2{
+    color: rgb(120, 0, 120);
+    background-color: white;
+}
+button{
+    color: white;
+    background-color: blue;
+}
+p{
+    color: hex(#000000);
+    background-color: white;
+    font-weight: bold;
+}

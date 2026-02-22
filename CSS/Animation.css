@@ -1,0 +1,77 @@
+.box {
+    width: 300px;
+    height: 100px;
+    background-color: hotpink;
+    /* animation-name: widthAnimation;
+    animation-duration: 3s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 3;
+    animation-direction:alternate ; */
+    animation: colorAnimation 4s ease-in 0s 2 normal;
+}
+
+@keyframes apnacollegeAnimation {
+    from {
+        font-size: 20px;
+    }
+    to {
+        font-size: 40px;
+    }
+}
+
+@keyframes widthAnimation {
+    from {
+        width: 20px;
+        background-color: burlywood;
+    }
+    to {
+        width: 300px;
+        background-color: chocolate;
+    }
+}
+
+@keyframes colorAnimation {
+    0% {
+        background-color: burlywood;
+    }
+    50% {
+        background-color: chocolate;
+    }
+    100% {
+        background-color: brown;
+    }
+}
+
+h2 {
+    background-color: crimson;
+    border: 2px solid black;
+}
+
+@media (max-width: 400px) {
+    h2 {
+        background-color: yellow;
+    }
+}
+
+@media (min-width: 200px) {
+    h2 {
+        background-color: black;
+    }
+}
+
+@media (min-width: 200px) and (max-width: 350px) {
+    h2 {
+        background-color: yellow;
+    }
+}
+
+@media (orientation:landscape) {
+    h2 {
+        background-color: cyan;
+    }
+}
+
+
+
+

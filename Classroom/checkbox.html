@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Checkbox</title>
+</head>
+<body>
+    <form action="/server">
+        <input type="checkbox" id="age" name="age" checked>
+        <label for="age">I am 18+ </label>
+        <button>submit</button>
+        <hr>
+        <div>
+            <input type="radio" name="fruit" id="apple" value="apple"/>
+            <label for="apple">apple</label>
+            <input type="radio" name="fruit" id=" mango" value="mango" />
+            <label for=" mango"> mango</label>
+            <input type="radio" name="fruit" id=" banana" value="banana"/>
+            <label for=" banana"> banana</label>
+            <br>
+            <button>submit</button>
+        </div>
+        <hr>
+        <div>
+            Choose your subjects:
+            <input type="checkbox" id="math" name="subjects" value="math" />
+            <label for="math">math</label>
+            <input type="checkbox" id=" science" name="subjects"value=" sci" />
+            <label for=" sci">sci</label>
+            <input type="checkbox" id=" english" name="subjects" value=" eng"/>
+            <label for=" eng">eng</label>
+            <input type="checkbox" id=" hindi" name="subjects" value=" hin" />
+            <label for="hin">hin</label>
+            <br>
+            <button>submit</button>
+        </div>
+        <br>
+        <div> Choose your profession:
+            <select name="profession" id="profession">
+                <option>Choose your option</option>
+                <option value="stud" selected>Student</option>
+                <option value="dev" selected> Developer</option>
+            </select>
+         </div>
+         <label for="vol">Select your volume level :</label>
+         <input type="range" id="vol" min="0" max="100" name="vol" step="10"/>
+         <br>
+         <label for="feedback">Please give your valuaable feedback: </label>
+         <textarea id="feedback" name="feedabck" rows="5" colums="5" placeholder="Write your feedback"></textarea>
+         <button>submit</button>
+    </form>
+</body>
+</html>
